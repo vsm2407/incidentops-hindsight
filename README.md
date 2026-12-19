@@ -1,6 +1,6 @@
 # IncidentOps
 
-Production incident triage console backed by persistent memory using **Hindsight** (`retain`, `recall`, `reflect`) and **Groq** inference.
+Production incident triage console backed by persistent memory using **Hindsight** (`retain`, `recall`, `reflect`) and **Groq** inference....
 
 Instead of treating every outage like a blank slate, IncidentOps remembers historical root causes, fixes that failed in the past, verified runbook commands, and on-call team preferences across weeks of incidents.
 
